@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* nav */
+        a {
+            margin-right: 210px;
+            text-decoration: none;
+
+        }
+
+        #firstA {
+            margin-left: 110px;
+        }
+
+        nav {
+            background-color: rgb(50, 47, 47);
+            height: 35px;
+            padding: 15px 5px 5px 5px;
+        }
+
+        body {
+            background-color: darkslategray;
+        }
+
+        /* first page */
+        .firstPage {
+            margin-top: 220px;
+            height: 60vh;
+
+        }
+
+        h1,
+        h2 {
+            text-align: center;
+            line-height: 80px;
+            font-size: 59px;
+        }
+
+        /* section  about me*/
+
+        h2 {
+            margin-bottom: 49px;
+
+        }
+
+        .aboutMe {
+            display: flex;
+            justify-content: space-around;
+            height: 80vh;
+
+        }
+
+        .left img {
+            width: 430px;
+        }
+
+        .right {
+            margin-top: 130px;
+            line-height: 35px;
+            width: 50%;
+            font-size: 25px;
+
+        }
+        /* Contact us in section */
+        .info{
+            display: flex;
+            justify-content:space-around;
+        }
+        
+        .form{
+            width: 10%;
+            height: 200px;
+            padding: 25px;
+            background-color: darkgray;
+        }
+        lable,input{
+            margin-bottom: 20px;
+        }
+        
+        .location{
+            width: 50%;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <a href="index.html" id="firstA">Home</a>
+                <a href="AboutMe.html">AboutMe</a>
+                <a href="ContactUs.html">ContactUs</a>
+                <a href="SocialMedia.html">SocialMedia</a>
+                <a href="Projects.html">Projects</a>
+            </nav>
+        </header>
+        <div class="firstPage">
+            <h1>Hello , My Name is Vaibhav Deshmukh</h1>
+            <h2>I am FullStack Developer</h2>
+        </div>
+        <section>
+            <h2>About Me</h2>
+            <div class="aboutMe">
+                <div class="left"><img src="img/ProfilePhoto-removebg-preview.png" alt=""></div>
+                <div class="right">
+                    <p>“Hello, my name is Vaibhav Deshmukh. I am a Full Stack Developer with experience in building and
+                        maintaining both front-end and back-end applications. I enjoy working with modern technologies,
+                        solving complex problems, and creating efficient, user-friendly solutions. I am always eager to
+                        learn new skills and grow as a developer.”</p>
+                </div>
+            </div>
+            <div class="contactUs">
+                <h2>Contact Us</h2>
+                <div class="info">
+                <div class="form">
+                <form action="">
+                    <label for="name">
+                        Name:
+                    </label>
+                    <input type="text" id="name">
+                    <label for="email">
+                        email:
+                    </label>
+                    <input type="email" id="email">
+                    <textarea name="text" id="text" placeholder="Enter your subject"></textarea>
+                </form>
+                </div>
+                
+                <div class="location">
+              <h2> locatotion</h2> 
+                </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
